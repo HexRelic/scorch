@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Scorch logo: a page with a burnt edge. Same geometry as docs/assets/logo.svg (256 units),
+     scaled by 0.3 and centred inside the 66dp adaptive icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.3"
+        android:scaleY="0.3"
+        android:translateX="14.4"
+        android:translateY="12">
+        <path
+            android:fillColor="#CAD3F5"
+            android:pathData="M76,44 H156 L188,76 V150 L176,162 L186,176 L166,186 L170,202 L150,196 L140,212 L124,198 L110,212 L98,196 L76,204 Z" />
+        <path
+            android:strokeColor="#F5A97F"
+            android:strokeWidth="8"
+            android:strokeLineJoin="round"
+            android:pathData="M188,150 L176,162 L186,176 L166,186 L170,202 L150,196 L140,212 L124,198 L110,212 L98,196 L76,204" />
+        <path
+            android:fillColor="#8AADF4"
+            android:pathData="M156,44 V76 H188 Z" />
+        <path
+            android:fillColor="#5B6078"
+            android:pathData="M101,92 H163 A5,5 0 0 1 163,102 H101 A5,5 0 0 1 101,92 Z M101,116 H163 A5,5 0 0 1 163,126 H101 A5,5 0 0 1 101,116 Z M101,140 H143 A5,5 0 0 1 143,150 H101 A5,5 0 0 1 101,140 Z" />
+        <path
+            android:fillColor="#F5A97F"
+            android:pathData="M98,230 A6,6 0 1 0 110,230 A6,6 0 1 0 98,230 Z M165,222 A5,5 0 1 0 175,222 A5,5 0 1 0 165,222 Z" />
+        <path
+            android:fillColor="#EED49F"
+            android:pathData="M138,236 A4,4 0 1 0 146,236 A4,4 0 1 0 138,236 Z" />
+    </group>
+</vector>

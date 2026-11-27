@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Scorch</string>
+    <string name="shred_with">Shred with Scorch</string>
+    <string name="notif_channel_name">Destruction progress</string>
+    <string name="notif_channel_desc">Progress of shredding, free space wiping and metadata cleaning.</string>
+</resources>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+<rect width="1280" height="640" fill="#24273a"/>
+<g transform="translate(90 170.0) scale(1.171875)"><rect width="256" height="256" rx="56" fill="#181926"/><path d="M76 44 H156 L188 76 V150 L176 162 L186 176 L166 186 L170 202 L150 196 L140 212 L124 198 L110 212 L98 196 L76 204 Z" fill="#CAD3F5"/><path d="M188 150 L176 162 L186 176 L166 186 L170 202 L150 196 L140 212 L124 198 L110 212 L98 196 L76 204" fill="none" stroke="#F5A97F" stroke-width="8" stroke-linejoin="round"/><path d="M156 44 V76 H188 Z" fill="#8AADF4"/><rect x="96" y="92" width="72" height="10" rx="5" fill="#5b6078"/><rect x="96" y="116" width="72" height="10" rx="5" fill="#5b6078"/><rect x="96" y="140" width="52" height="10" rx="5" fill="#5b6078"/><circle cx="104" cy="230" r="6" fill="#F5A97F"/><circle cx="142" cy="236" r="4" fill="#EED49F"/><circle cx="170" cy="222" r="5" fill="#F5A97F"/></g>
+<text x="450" y="300" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="140" font-weight="700" fill="#CAD3F5">Scorch</text>
+<text x="454" y="372" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#a5adcb">Offline file shredder for Android</text>
+<rect x="454" y="400" width="130" height="9" rx="4.5" fill="#F5A97F"/>
+</svg>

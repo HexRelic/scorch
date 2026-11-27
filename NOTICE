@@ -1,0 +1,18 @@
+Scorch
+Copyright 2026 HexRelic (https://github.com/HexRelic/scorch)
+
+Scorch is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option)
+any later version. See the LICENSE file or https://www.gnu.org/licenses/
+
+Scorch is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. A file shredder destroys data on purpose; check
+what you selected before you confirm.
+
+The name "Scorch" and the Scorch logo are not covered by the license.
+See TRADEMARKS.md.
+
+Scorch contains third-party libraries under their own licenses, listed
+in THIRD_PARTY_LICENSES.md.
